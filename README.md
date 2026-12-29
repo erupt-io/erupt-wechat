@@ -10,7 +10,7 @@ A WeChat Official Account admin on [erupt](https://www.erupt.xyz). Add the depen
 </dependency>
 ```
 
-Needs erupt 2.4.0 or newer. H2 comes along as the zero-config database; set `spring.datasource.*` to use another. Built on [WxJava](https://github.com/binarywang/WxJava).
+Needs erupt 2.5.0 or newer. H2 comes along as the zero-config database; set `spring.datasource.*` to use another. Built on [WxJava](https://github.com/binarywang/WxJava).
 
 ## What you get
 
